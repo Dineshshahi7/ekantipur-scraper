@@ -1,0 +1,11 @@
+Prompt 1:
+Create a Playwright Python script to click the "मनोरञ्जन" section link on ekantipur.com.
+
+Prompt 2:
+Extract top 5 entertainment news articles including title, image URL, category, and author.
+
+Prompt 3:
+Find and extract the "व्यंग्यिचत्र" (Cartoon of the Day) section with title, image URL, and author.
+
+Prompt 4:
+Format the extracted data into the required JSON structure.
